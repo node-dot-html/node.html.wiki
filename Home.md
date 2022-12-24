@@ -22,3 +22,16 @@ value attribute에 값을 넣으면 변수에 값이 할당됩니다.
 3. function
 
 ## if-else
+### if
+&lt;div class="if"&gt; 로 지정하면 if 조건문을 만들 수 있습니다.
+
+div onload attribute에 조건문을 씁니다. &lt;div class="if" onload="5 &gt; 3"&gt;
+
+### else
+&lt;div class="else"&gt; 로 지정하면 else 조건문을 만들 수 있습니다.
+
+### else if
+&lt;div class="else if"&gt; 로 지정하면 else if 조건문을 만들 수 있습니다.
+
+div onload attribute에 조건문을 씁니다.
+

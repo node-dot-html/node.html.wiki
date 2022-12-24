@@ -42,6 +42,9 @@ onload attribute에 조건문을 씁니다. &lt;div class="for" onload="5 &gt; 3
 
 onload attribute에 "true"가 있으면 무한루프입니다. &lt;div class="for" onload="5 &gt; 3"&gt;
 
+### for each
 tabindex  attribute에 list이름을 쓰면 for each와 같은 효과를 줍니다.
+
 data-index attribute에 index 변수 이름을 씁니다.
+
 data-value attribute에 value 변수 이름을 씁니다.

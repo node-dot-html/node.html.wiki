@@ -10,5 +10,15 @@ value attribute에 값을 넣으면 변수에 값이 할당됩니다.
 
 ### 자료형
 
-- 숫자형 : type attribute를 number 로 설정하면 숫자형 변수가 선언됩니다.
+- 숫자형 : type attribute를 number 로 설정하면 숫자형 변수가 선언됩니다. 숫자는 기본적으로 실수형입니다.
 - 문자열 : type attribute를 text 로 설정하면 숫자형 변수가 선언됩니다.
+- 리스트 : &lt;ol&gt; 태그를 사용해서 리스트를 선언합니다. 리스트의 아이템은 &lt;li&gt;로 지정합니다.
+- 딕셔너리 : &lt;ul&gt; 태그를 사용해서 딕셔너리를 선언합니다. 딕셔너리의 아이템은 &lt;li&gt;로 지정합니다. 
+
+# 블록
+&lt;div&gt; 태그를 선언하여 블록을 생성합니다. 블록은 세가지 타입이 있습니다. 이 타입은 class attribute로 지정합니다.
+1. if-else
+2. for
+3. function
+
+## if-else

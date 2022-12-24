@@ -59,8 +59,8 @@ data-value attribute에 value 변수 이름을 씁니다.
 예) 
 
 &lt;div class="function" name="func1"&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="number" value="0"/&gt;&lt;param name="param1"&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="text" value="default"/&gt;&lt;param name="param2`"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="number" value="0"/&gt;&lt;/param&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="text" value="default"/&gt;&lt;/param&gt;
 
 ### return
 div 블록에서 &lt;output for="value"&gt; 를 하면 for에 해당되는 값이 리턴이 됩니다.

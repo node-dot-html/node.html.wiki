@@ -15,6 +15,16 @@ value attribute에 값을 넣으면 변수에 값이 할당됩니다.
 - 리스트 : &lt;ol&gt; 태그를 사용해서 리스트를 선언합니다. 리스트의 아이템은 &lt;li&gt;로 지정합니다.
 - 딕셔너리 : &lt;ul&gt; 태그를 사용해서 딕셔너리를 선언합니다. 딕셔너리의 아이템은 &lt;li&gt;로 지정합니다. 
 
+
+### 변수의 사용
+&lt;var&gt;변수이름&lt;/var&gt; 으로 사용합니다.
+
+예시 
+
+&lt;article&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;var&gt;sum&lt;/var&gt; = &lt;var&gt;value1&lt;/var&gt; + &lt;var&gt;value2&lt;/var&gt;<br>
+&lt;/article&gt;
+
 # 블록
 &lt;div&gt; 태그를 선언하여 블록을 생성합니다. 블록은 세가지 타입이 있습니다. 이 타입은 class attribute로 지정합니다.
 1. if-else
@@ -64,3 +74,9 @@ data-value attribute에 value 변수 이름을 씁니다.
 
 ### return
 div 블록에서 &lt;output for="value"&gt; 를 하면 for에 해당되는 값이 리턴이 됩니다.
+
+## article
+예약되어 있는 태그를 제외한 실행문은 article 태그를 사용합니다.
+
+## p
+콘솔에 프린트를 합니다.

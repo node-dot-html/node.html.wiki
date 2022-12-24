@@ -48,3 +48,19 @@ tabindex  attribute에 list이름을 쓰면 for each와 같은 효과를 줍니�
 data-index attribute에 index 변수 이름을 씁니다.
 
 data-value attribute에 value 변수 이름을 씁니다.
+
+## function
+
+&lt;div class="function"&gt; 로 지정하면 function을 만들 수 있습니다.
+
+### parameter
+&lt;div class="function"&gt; tag 내부에 가장 처음 나오는 &lt;param&gt; tag는 매개변수가 됩니다. 단 &lt;param&gt; tag위에는 &lt;param&gt; tag 외에 아무것도 있으면 안됩니다.
+
+예) 
+
+&lt;div class="function" name="func1"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="number" value="0"/&gt;&lt;param name="param1"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;param name="param1"&gt;&lt;input type="text" value="default"/&gt;&lt;param name="param2`"&gt;
+
+### return
+div 블록에서 &lt;output for="value"&gt; 를 하면 for에 해당되는 값이 리턴이 됩니다.
